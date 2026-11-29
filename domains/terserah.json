@@ -1,0 +1,11 @@
+
+{
+  "$schema": "../schema/domain.schema.json",
+  "owner": {
+    "github": "ivanilham36"
+  },
+  "description": "Terserah website hosted on Netlify",
+  "records": {
+    "CNAME": "basingwis.netlify.app"
+  }
+}
